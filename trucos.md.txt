@@ -1,0 +1,38 @@
+EMMET — HTML
+============
+!                              → Estructura HTML5 completa
+p.destacado                    → <p class="destacado"></p>
+p#inicio                       → <p id="inicio"></p>
+ul>li*3                        → <ul> con 3 <li>
+ul>li*3>a                      → Lista con 3 enlaces
+section>h2+p                   → <section> con <h2> y <p>
+input:text                     → <input type="text">
+input:email                    → <input type="email">
+input:submit                   → <input type="submit">
+form>fieldset>legend+label+input:text → Estructura de formulario
+
+
+EMMET — CSS
+===========
+bgc      → background-color:
+fz16     → font-size: 16px
+fw:b     → font-weight: bold
+ta:c     → text-align: center
+td:n     → text-decoration: none
+c:#333   → color: #333
+p20      → padding: 20px
+m20      → margin: 20px
+w100p    → width: 100%
+bd       → border:
+
+
+SHORTCUTS VS CODE
+=================
+Shift + Alt + F   → Formatea todo el documento
+Ctrl + /          → Comenta/descomenta línea
+Alt + Arriba/Abajo → Mueve línea arriba/abajo
+Ctrl + D          → Selecciona la siguiente ocurrencia igual
+Alt + clic        → Multi-cursor
+Ctrl + Space      → Fuerza el autocompletado
+Ctrl + Z          → Deshacer
+Ctrl + S          → Guardar (Live Server recarga)

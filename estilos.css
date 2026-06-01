@@ -1,0 +1,47 @@
+h2 {
+  color: #0066cc; /* Color azul para los encabezados */
+}
+body {
+  font-family: Arial, sans-serif; /* Fuente para el cuerpo del documento */
+  background-color: #f5f5f5; /* Color de fondo claro */
+  margin: 20px; /* Margen alrededor del contenido */
+}
+p {
+  font-size: 16px; /* Tamaño de fuente para los párrafos */
+  color: #333333; /* Color de texto oscuro para los párrafos */
+}
+header {
+  background-color: #0066cc; /* Fondo oscuro para el encabezado */
+  color: white; /* Texto blanco en el encabezado */
+  padding: 10px; /* Espaciado interno del encabezado */
+  text-align: center; /* Centrar el texto del encabezado */
+}
+#Inicio {
+  background-color: #ffffff; /* Fondo blanco para la sección de inicio */
+  padding: 20px; /* Espaciado interno de la sección de inicio */
+  border-radius: 5px; /* Bordes redondeados para la sección de inicio */
+}
+#Contacto {
+  background-color: #e8f4f8; /* Fondo blanco para la sección de contacto */
+  padding: 20px; /* Espaciado interno de la sección de contacto */
+  border-radius: 5px; /* Bordes redondeados para la sección de contacto */
+}
+.destacado {
+  font-weight: bold; /* Texto en negrita para destacar */
+  color: #0066cc; /* Color azul para destacar */
+  font-style: italic; /* Texto en cursiva para destacar */
+}
+nav a {
+  color: white; /* Color azul para los enlaces de navegación */
+  text-decoration: none; /* Sin subrayado en los enlaces */
+  margin: 0 10px; /* Espaciado entre los enlaces */
+}
+nav ul {
+  list-style-type: none; /* Sin viñetas en la lista de navegación */
+  padding: 0; /* Sin padding en la lista de navegación */
+}
+footer p {
+  font-size: 12px; /* Tamaño de fuente más pequeño para el pie de página */
+  color: #666666; /* Color gris para el texto del pie de página */
+  text-align: center; /* Centrar el texto del pie de página */
+}
